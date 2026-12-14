@@ -1,10 +1,8 @@
-<h1 align="center">Jylan Annisa Mumtaza Syidana</h1>
-
-<p align="center">AI engineering, data and web projects, plus video work behind the camera</p>
+<img src="assets/banner.svg" width="100%" alt="Jylan Annisa Mumtaza Syidana, machine learning, dashboards and video work"/>
 
 <p align="center">
-  <a href="https://moomtazz.github.io/">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/jylan-annisa-mumtaza-syidana-0065442ab">LinkedIn</a>
+  <a href="https://moomtazz.github.io/"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jylan-annisa-mumtaza-syidana-0065442ab"><b>LinkedIn</b></a>
 </p>
 
 ## About
