@@ -25,6 +25,13 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           games: 'puzzle-bobble'
 
+      - name: match the profile colors
+        run: |
+          for f in dist/*.svg; do
+            sed -i -e 's/#e74c3c/#9b7bff/gI' -e 's/#f1c40f/#7ab8ff/gI' -e 's/#0d1117/#110f26/gI' -e 's/#161b22/#1d1942/gI' -e 's/#8b949e/#9d97c4/gI' "$f"
+          done
+          cp dist/puzzle-bobble-contribution-graph-dark.svg dist/puzzle-bobble-contribution-graph.svg
+
       - name: push graph to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

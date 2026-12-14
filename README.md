@@ -43,11 +43,7 @@ I'm a student at Institut Teknologi Sepuluh Nopember who builds machine learning
 
 ## Commit Activity
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/moomtazz/moomtazz/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/moomtazz/moomtazz/output/pacman-contribution-graph.svg">
-  <img alt="Contribution graph played as Pac-Man" src="https://raw.githubusercontent.com/moomtazz/moomtazz/output/pacman-contribution-graph.svg">
-</picture>
+<img src="https://raw.githubusercontent.com/moomtazz/moomtazz/output/puzzle-bobble-contribution-graph.svg" width="100%" alt="Contribution graph played as Puzzle Bobble"/>
 
 ## Repositories
 
