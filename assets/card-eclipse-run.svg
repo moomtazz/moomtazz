@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150">
+<style>
+.h{font:600 22px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#f4f1ff}
+.d{font:400 14px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#a9a3d0}
+.t{font:600 11.5px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#f2d36b}
+.b{font:500 12px 'Segoe UI','Helvetica Neue',Arial,sans-serif}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17142f"/><stop offset="1" stop-color="#110f26"/></linearGradient></defs>
+<rect x=".5" y=".5" width="479" height="149" rx="14" fill="url(#g)" stroke="#2a2455"/>
+<rect x="26" y="22" width="22" height="3" rx="1.5" fill="#f2d36b"/>
+<text x="26" y="52" class="h">Eclipse Run</text>
+<text x="26" y="73" class="d">2D puzzle game where one key switches</text><text x="26" y="91" class="d">between a side and a top view</text>
+<rect x="26" y="110" width="52" height="24" rx="12" fill="#f2d36b" fill-opacity=".12" stroke="#f2d36b" stroke-opacity=".45"/><text x="52" y="126.5" text-anchor="middle" class="t">Game</text><rect x="86" y="110" width="66" height="24" rx="12" fill="#f2d36b" fill-opacity=".12" stroke="#f2d36b" stroke-opacity=".45"/><text x="119" y="126.5" text-anchor="middle" class="t">Puzzle</text>
+<g transform="translate(394,22)" fill="none" stroke="#f2d36b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="28" r="14"/><circle cx="36" cy="28" r="14"/></g>
+</svg>
