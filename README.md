@@ -14,9 +14,9 @@ I'm a student at Institut Teknologi Sepuluh Nopember who builds machine learning
 <a href="https://moomtazz.github.io/"><img src="assets/card-geothermal.svg" width="100%" alt="Geothermal, prospect mapping from geospatial layers"/></a>
 
 <a href="https://poverty-map-web.vercel.app/"><img src="assets/card-mapan.svg" width="49%" alt="MAPAN, poverty map of East Java"/></a>
-<a href="https://github.com/moomtazz/sentinel-ai"><img src="assets/card-sentinel-ai.svg" width="49%" alt="Sentinel AI, brand reputation monitoring"/></a>
+<a href="https://moomtazz.github.io/"><img src="assets/card-kardiascan.svg" width="49%" alt="KardiaScan, triage from paper ECG photos"/></a>
 
-<a href="https://moomtazz.github.io/AgriFlow/"><img src="assets/card-agriflow.svg" width="49%" alt="AgriFlow, rice husk purchase planning"/></a>
+<a href="https://moomtazz.github.io/"><img src="assets/card-capy-conquest.svg" width="49%" alt="Capy Conquest, a 3D dungeon game"/></a>
 <a href="https://moomtazz.github.io/"><img src="assets/card-eclipse-run.svg" width="49%" alt="Eclipse Run, a 2D puzzle game"/></a>
 
 ## Toolbox
@@ -40,11 +40,4 @@ I'm a student at Institut Teknologi Sepuluh Nopember who builds machine learning
 
 ## Repositories
 
-**Machine learning**
-[segmentasi-instance-indoor](https://github.com/moomtazz/segmentasi-instance-indoor) · [workflow-CI](https://github.com/moomtazz/workflow-CI) · [Eksperimen_SML_Jylan-Annisa-Mumtaza-Syidana](https://github.com/moomtazz/Eksperimen_SML_Jylan-Annisa-Mumtaza-Syidana) · [sentinel-ai](https://github.com/moomtazz/sentinel-ai)
-
-**Web**
-[moomtazz.github.io](https://github.com/moomtazz/moomtazz.github.io) · [matchhome-preview](https://github.com/moomtazz/matchhome-preview) · [AgriFlow](https://github.com/moomtazz/AgriFlow) · [Visin-earthquakes](https://github.com/moomtazz/Visin-earthquakes)
-
-**Coursework**
-[Praktikum-strukdat](https://github.com/moomtazz/Praktikum-strukdat) · [dasprog-part-1](https://github.com/moomtazz/dasprog-part-1) · [Course-web](https://github.com/moomtazz/Course-web) · [website-sekolah](https://github.com/moomtazz/website-sekolah) · [ETS-PWEB](https://github.com/moomtazz/ETS-PWEB)
+[segmentasi-instance-indoor](https://github.com/moomtazz/segmentasi-instance-indoor) · [sentinel-ai](https://github.com/moomtazz/sentinel-ai) · [matchhome-preview](https://github.com/moomtazz/matchhome-preview) · [AgriFlow](https://github.com/moomtazz/AgriFlow) · [Visin-earthquakes](https://github.com/moomtazz/Visin-earthquakes) · [workflow-CI](https://github.com/moomtazz/workflow-CI)
