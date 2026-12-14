@@ -19,6 +19,16 @@ I'm a student at Institut Teknologi Sepuluh Nopember who builds machine learning
 <a href="https://moomtazz.github.io/"><img src="assets/card-capy-conquest.svg" width="49%" alt="Capy Conquest, a 3D dungeon game"/></a>
 <a href="https://moomtazz.github.io/"><img src="assets/card-eclipse-run.svg" width="49%" alt="Eclipse Run, a 2D puzzle game"/></a>
 
+## Achievements
+
+**1st place** · Ruang KURasi 2025, KUR The Next, Coordinating Ministry for Economic Affairs
+
+**Winner** · Yogyakarta Economic Symposium 2026, Bank Indonesia DIY
+
+**Top 10, ranked 6th nationally** · BRINathon 2026
+
+**Finalist** · BRIN AIdeaNation 2026
+
 ## Toolbox
 
 <p align="center">
