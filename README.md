@@ -11,20 +11,13 @@ I'm a student at Institut Teknologi Sepuluh Nopember who builds machine learning
 
 ## Projects
 
-**Machine Learning**
+<a href="https://moomtazz.github.io/"><img src="assets/card-geothermal.svg" width="100%" alt="Geothermal, prospect mapping from geospatial layers"/></a>
 
-<a href="https://moomtazz.github.io/"><img src="assets/card-geothermal.svg" width="49%" alt="Geothermal"/></a>
-<a href="https://poverty-map-web.vercel.app/"><img src="assets/card-mapan.svg" width="49%" alt="MAPAN"/></a>
+<a href="https://poverty-map-web.vercel.app/"><img src="assets/card-mapan.svg" width="49%" alt="MAPAN, poverty map of East Java"/></a>
+<a href="https://github.com/moomtazz/sentinel-ai"><img src="assets/card-sentinel-ai.svg" width="49%" alt="Sentinel AI, brand reputation monitoring"/></a>
 
-**Web Apps**
-
-<a href="https://github.com/moomtazz/sentinel-ai"><img src="assets/card-sentinel-ai.svg" width="49%" alt="Sentinel AI"/></a>
-<a href="https://moomtazz.github.io/AgriFlow/"><img src="assets/card-agriflow.svg" width="49%" alt="AgriFlow"/></a>
-
-**Games**
-
-<a href="https://moomtazz.github.io/"><img src="assets/card-eclipse-run.svg" width="49%" alt="Eclipse Run"/></a>
-<a href="https://github.com/moomtazz/Roll-a-Ball"><img src="assets/card-roll-a-ball.svg" width="49%" alt="Roll-a-Ball"/></a>
+<a href="https://moomtazz.github.io/AgriFlow/"><img src="assets/card-agriflow.svg" width="49%" alt="AgriFlow, rice husk purchase planning"/></a>
+<a href="https://moomtazz.github.io/"><img src="assets/card-eclipse-run.svg" width="49%" alt="Eclipse Run, a 2D puzzle game"/></a>
 
 ## Toolbox
 
